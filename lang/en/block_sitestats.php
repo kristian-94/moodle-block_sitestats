@@ -28,3 +28,5 @@ $string['categorychoice'] = 'Category choice';
 $string['categorychoice_desc'] = 'Choose the categories you want to display in the block';
 $string['topcourseslimit'] = 'Top courses limit';
 $string['topcourseslimit_desc'] = 'Number of top courses to display in the block';
+
+$string['privacy:metadata'] = 'This plugin does not store any personal data.';
