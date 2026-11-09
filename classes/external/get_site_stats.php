@@ -26,10 +26,10 @@ namespace block_sitestats\external;
 defined('MOODLE_INTERNAL') || die;
 
 use core_user\output\status_field;
-use external_function_parameters;
-use external_single_structure;
-use external_multiple_structure;
-use external_value;
+use core_external\external_function_parameters;
+use core_external\external_single_structure;
+use core_external\external_multiple_structure;
+use core_external\external_value;
 use context_system;
 use moodle_url;
 
