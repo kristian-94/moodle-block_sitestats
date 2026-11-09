@@ -33,6 +33,8 @@ if ($ADMIN->fulltree) {
 
     $settings->add(new admin_setting_configmulticheckbox('block_sitestats/categorychoices',
             new lang_string('categorychoice', 'block_sitestats'),
-            new lang_string('categorychoice_desc', 'block_sitestats'), null, $options)
+            // A null default is never written, so get_setting() keeps returning null and
+            // any_new_admin_settings() sends every visit to Notifications to upgradesettings.php.
+            new lang_string('categorychoice_desc', 'block_sitestats'), [], $options)
     );
 }
